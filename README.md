@@ -3,8 +3,6 @@
 
 <p align="left"> <img src="https://komarev.com/ghpvc/?username=anuj452005&label=Profile%20views&color=0e75b6&style=flat" alt="anuj452005" /> </p>
 
-- 
-
 - 📫 How to reach me **officialanuj455@gmail.com**
 
 - ⚡ Fun fact **I am dead serious**
