@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="500" viewBox="0 0 1200 500" role="img" aria-labelledby="title desc" font-family="Arial, Helvetica, sans-serif">
+  <title id="title">ReCall — always-on personal agent</title>
+  <desc id="desc">A deep green project card showing the ReCall goal, agent, and evidence-backed outcome flow, with memory, schedules, Cloudflare Workers, D1, Telegram, tests, and a demo.</desc>
+  <rect x="10" y="10" width="1180" height="480" rx="28" fill="#214E41" stroke="#17231F" stroke-width="4"/>
+  <rect x="54" y="48" width="34" height="6" rx="3" fill="#DF7355"/>
+  <text x="104" y="57" fill="#A9C2B2" font-size="15" font-weight="700" letter-spacing="3">01 / ALWAYS-ON PERSONAL AGENT</text>
+  <text x="52" y="137" fill="#F4F0E8" font-size="58" font-weight="800">ReCall</text>
+  <text x="56" y="184" fill="#F4F0E8" font-size="24">A durable, owner-controlled agent</text>
+  <text x="56" y="218" fill="#F4F0E8" font-size="24">for goals that need follow-through.</text>
+  <path d="M57 244C180 237 303 251 430 241" fill="none" stroke="#DF7355" stroke-width="4" stroke-linecap="round"/>
+  <text x="56" y="292" fill="#DCE7E5" font-size="18">Bounded runs. Versioned memory.</text>
+  <text x="56" y="322" fill="#DCE7E5" font-size="18">Evidence-backed progress. Human approval.</text>
+  <text x="56" y="414" fill="#F4F0E8" font-size="18" font-weight="700">Cloudflare Workers · D1 · Telegram</text>
+  <text x="56" y="454" fill="#A9C2B2" font-size="17">106 passing tests   /   CI   /   110-second demo</text>
+
+  <rect x="610" y="64" width="536" height="374" rx="24" fill="#F4F0E8" stroke="#17231F" stroke-width="3"/>
+  <text x="650" y="105" fill="#214E41" font-size="14" font-weight="700" letter-spacing="2">THE WORKING LOOP</text>
+  <path d="M787 182H830M963 182H1000" fill="none" stroke="#17231F" stroke-width="3" stroke-linecap="round"/>
+  <path d="M821 174L832 182L821 190M991 174L1002 182L991 190" fill="none" stroke="#17231F" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="650" y="138" width="136" height="88" rx="15" fill="#DCE7E5" stroke="#17231F" stroke-width="2.5"/>
+  <circle cx="680" cy="170" r="12" fill="none" stroke="#DF7355" stroke-width="3"/>
+  <circle cx="680" cy="170" r="4" fill="#DF7355"/>
+  <text x="718" y="178" fill="#17231F" font-size="20" font-weight="700" text-anchor="middle">Goal</text>
+  <text x="718" y="203" fill="#52615B" font-size="13" text-anchor="middle">plain English</text>
+
+  <rect x="832" y="138" width="130" height="88" rx="15" fill="#A9C2B2" stroke="#17231F" stroke-width="2.5"/>
+  <circle cx="858" cy="165" r="6" fill="#214E41"/>
+  <circle cx="877" cy="157" r="6" fill="#214E41"/>
+  <circle cx="880" cy="180" r="6" fill="#214E41"/>
+  <path d="M858 165L877 157L880 180L858 165" fill="none" stroke="#214E41" stroke-width="2"/>
+  <text x="918" y="177" fill="#17231F" font-size="20" font-weight="700" text-anchor="middle">Agent</text>
+  <text x="897" y="203" fill="#34473F" font-size="13" text-anchor="middle">bounded tools</text>
+
+  <rect x="1004" y="138" width="104" height="88" rx="15" fill="#DF7355" stroke="#17231F" stroke-width="2.5"/>
+  <path d="M1025 170L1035 180L1053 158" fill="none" stroke="#17231F" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="1056" y="207" fill="#17231F" font-size="14" font-weight="700" text-anchor="middle">Outcome</text>
+
+  <path d="M1057 252C1050 321 933 344 859 304C807 276 754 282 722 312" fill="none" stroke="#214E41" stroke-width="3" stroke-dasharray="7 8" stroke-linecap="round"/>
+  <path d="M727 299L716 314L735 317" fill="none" stroke="#214E41" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="652" y="338" width="454" height="58" rx="14" fill="#FFFAF2" stroke="#A9C2B2" stroke-width="2"/>
+  <text x="879" y="373" fill="#214E41" font-size="17" font-weight="700" text-anchor="middle">memory  /  schedules  /  evidence</text>
+  <text x="1098" y="477" fill="#A9C2B2" font-family="Georgia, serif" font-size="18" font-style="italic" text-anchor="end">sleep between events, not between goals.</text>
+</svg>

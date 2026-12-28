@@ -1,90 +1,51 @@
-# Hi, I'm Anuj Tripathi 👋
+![Anuj Tripathi — software engineer, SDE Intern at Harness, and C4GT 2025 contributor](./assets/profile-header.svg)
 
-**SDE Intern at Harness · C4GT 2025 Contributor · Full-Stack & AI Systems
-Developer**
+I’m Anuj. I like turning messy problems into software that feels
+straightforward. Lately, that has meant AI agents with guardrails, distributed
+systems that recover cleanly, and tools I would actually want to use.
 
-I build reliable developer tools, AI-powered systems, and full-stack products.
-My recent work focuses on durable agent runtimes, backend architecture, and
-applied machine learning.
+I care about the unglamorous parts too: retries, migrations, tests, and error
+messages that tell you what to do next.
 
-[Featured Projects](#featured-projects) ·
-[Engineering Toolbox](#engineering-toolbox) · [Connect](#connect)
+[Selected work](#selected-work) · [Toolbox](#toolbox) · [Elsewhere](#elsewhere)
 
-## About Me
+## Selected Work
 
-- SDE Intern at **Harness** and **C4GT 2025 Contributor**.
-- Interested in AI agents, scalable backend systems, and developer experience.
-- Based in Bengaluru, India.
+[![ReCall — a durable personal agent with goals, memory, schedules, and evidence-backed outcomes](./assets/project-recall.svg)](https://github.com/anuj452005/ReCall)
 
-## Featured Projects
-
-### ReCall — Always-On Personal Agent
-
-[Watch the 110-second demo](https://github.com/anuj452005/ReCall/issues/1) ·
-[Source](https://github.com/anuj452005/ReCall) ·
+[Watch the demo](https://github.com/anuj452005/ReCall/issues/1) ·
 [Architecture](https://github.com/anuj452005/ReCall#architecture) ·
 [Live health endpoint](https://always-on-agent-prod.recallagent.workers.dev/health)
 
-A private, goal-oriented agent that chats through Telegram and performs durable,
-owner-controlled runs on Cloudflare's serverless platform.
+| Distributed systems | Products, tools & applied ML |
+| :---: | :---: |
+| ![FlowForge — concurrency-safe workflow scheduling and recovery](./assets/project-flowforge.svg) | [![Real-Time Chat — three independent services with responsive messaging](./assets/project-realtime-chat.svg)](https://github.com/anuj452005/Real-time-chat-application) |
+| [![Apex CLI — a command-line agent that plans, executes, and reflects](./assets/project-apex.svg)](https://github.com/anuj452005/Apex-cli) | [![SANKET — Indian classical dance mudra detection](./assets/project-sanket.svg)](https://github.com/anuj452005/Mudra-Classifier-ML) |
 
-- Converts plain-English goals into bounded tasks, measurable progress, and
-  evidence-backed outcomes.
-- Provides versioned memory, session recall, schedules, approval gates, and a
-  kill switch.
-- Uses deterministic tool policy, durable checkpoints, and an outbox with
-  delivery retries.
-- Includes **106 passing tests**, CI, and a narrated architecture demo.
+## Toolbox
 
-**Stack:** TypeScript, Cloudflare Workers, D1, Queues, Cron, Telegram Bot API,
-Vitest.
+- **Languages:** C, C++, Python, Java, JavaScript, TypeScript, Go, SQL.
+- **Frameworks & libraries:** React, Next.js, Node.js, Express, Fastify,
+  Tailwind CSS, Material UI, FastAPI.
+- **AI & agent systems:** LangGraph, LangChain, tool calling, agent memory,
+  PyTorch, YOLOv8.
+- **Data & infrastructure:** PostgreSQL, MongoDB, MySQL, Redis, Prisma,
+  RabbitMQ, Socket.IO, Cloudflare Workers, D1, Queues.
+- **Tools & practices:** Docker, Git, GitHub Actions, Linux, CI/CD, Vite,
+  Webpack, Cypress, Jest, OAuth 2.0.
 
-### Apex CLI
+## Elsewhere
 
-[Source](https://github.com/anuj452005/Apex-cli)
-
-An AI-powered command-line interface for conversational development workflows.
-
-- Uses LangGraph for planning, execution, reflection, and tool calling.
-- Supports streaming responses, persistent sessions, and sliding-window memory
-  with automatic summarization.
-- Includes device-flow authentication and file, code-execution, and web-search
-  tools.
-
-**Stack:** Node.js, Express, Next.js, LangGraph, LangChain, Prisma, PostgreSQL.
-
-### SANKET — Indian Classical Dance Mudra Detection
-
-[Source](https://github.com/anuj452005/Mudra-Classifier-ML)
-
-An applied-ML platform for recognizing Indian classical dance hand gestures and
-helping users learn their meanings.
-
-- Combines YOLOv8 and PyTorch detection with a FastAPI inference service.
-- Supports eight classical dance forms and includes an educational chatbot.
-- Provides a responsive React and TypeScript interface.
-
-**Stack:** Python, PyTorch, YOLOv8, FastAPI, React, TypeScript, Gemini.
-
-## Engineering Toolbox
-
-- **Languages:** TypeScript, JavaScript, Python, C++, Java, SQL.
-- **Full-Stack:** React, Next.js, Node.js, Express, FastAPI, Tailwind CSS.
-- **AI Systems:** LangGraph, LangChain, tool calling, agent memory, PyTorch,
-  YOLOv8.
-- **Cloud & DevOps:** Cloudflare Workers, D1, Queues, Cron, PostgreSQL,
-  MongoDB, Prisma, Git, GitHub Actions, Linux.
-
-## Competitive Programming
-
+**Competitive programming:**
 [Codeforces](https://codeforces.com/profile/anujtr_455) ·
 [LeetCode](https://www.leetcode.com/triapthi_anuj_) ·
 [CodeChef](https://www.codechef.com/users/anuj455)
 
-## Connect
-
+**Say hello:**
 [LinkedIn](https://www.linkedin.com/in/anuj-tripathi-1aa371294/) ·
 [Email](mailto:officialanuj455@gmail.com)
 
-Open to conversations about backend systems, AI agents, developer tools, and
-open-source collaboration.
+If you’re working on developer tools, backend systems, or agents, I’d enjoy
+comparing notes.
+
+[![Useful software. Honest engineering. Say hello.](./assets/profile-footer.svg)](https://www.linkedin.com/in/anuj-tripathi-1aa371294/)
