@@ -1,21 +1,90 @@
-<h1 align="center">Hi 👋, I'm Anuj Tripathi</h1>
-<h3 align="center">A passionate developer and competitive programmer from India</h3>
+# Hi, I'm Anuj Tripathi 👋
 
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=anuj452005&label=Profile%20views&color=0e75b6&style=flat" alt="anuj452005" /> </p>
+**SDE Intern at Harness · C4GT 2025 Contributor · Full-Stack & AI Systems
+Developer**
 
-- 📫 How to reach me **officialanuj455@gmail.com**
+I build reliable developer tools, AI-powered systems, and full-stack products.
+My recent work focuses on durable agent runtimes, backend architecture, and
+applied machine learning.
 
-- ⚡ Fun fact **I am dead serious**
+[Featured Projects](#featured-projects) ·
+[Engineering Toolbox](#engineering-toolbox) · [Connect](#connect)
 
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://www.codechef.com/users/anuj455" target="blank"><img align="center" src="https://cdn.jsdelivr.net/npm/simple-icons@3.1.0/icons/codechef.svg" alt="anuj455" height="30" width="40" /></a>
-<a href="https://codeforces.com/profile/anujtr_455" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/codeforces.svg" alt="anujtr_455" height="30" width="40" /></a>
-<a href="https://www.leetcode.com/triapthi_anuj_" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/leet-code.svg" alt="triapthi_anuj_" height="30" width="40" /></a>
-<a href="https://www.topcoder.com/members/anujasfowe" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/topcoder.svg" alt="anujasfowe" height="30" width="40" /></a>
-</p>
+## About Me
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://getbootstrap.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/bootstrap/bootstrap-plain-wordmark.svg" alt="bootstrap" width="40" height="40"/> </a> <a href="https://www.cprogramming.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/c/c-original.svg" alt="c" width="40" height="40"/> </a> <a href="https://www.w3schools.com/cpp/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" alt="cplusplus" width="40" height="40"/> </a> <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/> </a> <a href="https://www.djangoproject.com/" target="_blank" rel="noreferrer"> <img src="https://cdn.worldvectorlogo.com/logos/django.svg" alt="django" width="40" height="40"/> </a> <a href="https://expressjs.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/express/express-original-wordmark.svg" alt="express" width="40" height="40"/> </a> <a href="https://git-scm.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/> </a> <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/> </a> <a href="https://www.java.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="java" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/> </a> <a href="https://www.linux.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg" alt="linux" width="40" height="40"/> </a> <a href="https://www.mongodb.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original-wordmark.svg" alt="mongodb" width="40" height="40"/> </a> <a href="https://www.mysql.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="40" height="40"/> </a> <a href="https://nodejs.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original-wordmark.svg" alt="nodejs" width="40" height="40"/> </a> <a href="https://www.php.net" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/php/php-original.svg" alt="php" width="40" height="40"/> </a> <a href="https://www.python.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> </a> <a href="https://reactjs.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original-wordmark.svg" alt="react" width="40" height="40"/> </a> </p>
+- SDE Intern at **Harness** and **C4GT 2025 Contributor**.
+- Interested in AI agents, scalable backend systems, and developer experience.
+- Based in Bengaluru, India.
 
-<p><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=anuj452005&" alt="anuj452005" /></p>
+## Featured Projects
+
+### ReCall — Always-On Personal Agent
+
+[Watch the 110-second demo](https://github.com/anuj452005/ReCall/issues/1) ·
+[Source](https://github.com/anuj452005/ReCall) ·
+[Architecture](https://github.com/anuj452005/ReCall#architecture) ·
+[Live health endpoint](https://always-on-agent-prod.recallagent.workers.dev/health)
+
+A private, goal-oriented agent that chats through Telegram and performs durable,
+owner-controlled runs on Cloudflare's serverless platform.
+
+- Converts plain-English goals into bounded tasks, measurable progress, and
+  evidence-backed outcomes.
+- Provides versioned memory, session recall, schedules, approval gates, and a
+  kill switch.
+- Uses deterministic tool policy, durable checkpoints, and an outbox with
+  delivery retries.
+- Includes **106 passing tests**, CI, and a narrated architecture demo.
+
+**Stack:** TypeScript, Cloudflare Workers, D1, Queues, Cron, Telegram Bot API,
+Vitest.
+
+### Apex CLI
+
+[Source](https://github.com/anuj452005/Apex-cli)
+
+An AI-powered command-line interface for conversational development workflows.
+
+- Uses LangGraph for planning, execution, reflection, and tool calling.
+- Supports streaming responses, persistent sessions, and sliding-window memory
+  with automatic summarization.
+- Includes device-flow authentication and file, code-execution, and web-search
+  tools.
+
+**Stack:** Node.js, Express, Next.js, LangGraph, LangChain, Prisma, PostgreSQL.
+
+### SANKET — Indian Classical Dance Mudra Detection
+
+[Source](https://github.com/anuj452005/Mudra-Classifier-ML)
+
+An applied-ML platform for recognizing Indian classical dance hand gestures and
+helping users learn their meanings.
+
+- Combines YOLOv8 and PyTorch detection with a FastAPI inference service.
+- Supports eight classical dance forms and includes an educational chatbot.
+- Provides a responsive React and TypeScript interface.
+
+**Stack:** Python, PyTorch, YOLOv8, FastAPI, React, TypeScript, Gemini.
+
+## Engineering Toolbox
+
+- **Languages:** TypeScript, JavaScript, Python, C++, Java, SQL.
+- **Full-Stack:** React, Next.js, Node.js, Express, FastAPI, Tailwind CSS.
+- **AI Systems:** LangGraph, LangChain, tool calling, agent memory, PyTorch,
+  YOLOv8.
+- **Cloud & DevOps:** Cloudflare Workers, D1, Queues, Cron, PostgreSQL,
+  MongoDB, Prisma, Git, GitHub Actions, Linux.
+
+## Competitive Programming
+
+[Codeforces](https://codeforces.com/profile/anujtr_455) ·
+[LeetCode](https://www.leetcode.com/triapthi_anuj_) ·
+[CodeChef](https://www.codechef.com/users/anuj455)
+
+## Connect
+
+[LinkedIn](https://www.linkedin.com/in/anuj-tripathi-1aa371294/) ·
+[Email](mailto:officialanuj455@gmail.com)
+
+Open to conversations about backend systems, AI agents, developer tools, and
+open-source collaboration.
